@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Skip it! YT Music Artist Blocker</title>
+<style>
+  :root { --bg:#fff; --fg:#1c1c1e; --muted:#5f6368; --accent:#e02a2a; --card:#f5f5f7; --line:#e3e3e6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --fg:#f1f1f1; --muted:#a0a0a5; --accent:#ff6b6b; --card:#1e1e1e; --line:#333; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .brand { font-weight:800; font-size:22px; }
+  .langs button { font:inherit; font-size:14px; padding:6px 12px; margin-left:6px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); cursor:pointer; }
+  .langs button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); font-weight:600; }
+  h1 { font-size:30px; line-height:1.2; margin:20px 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  .date { color:var(--muted); font-size:14px; margin:0 0 20px; }
+  .summary { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:14px 16px; }
+  ul { padding-left:22px; } li { margin:6px 0; }
+  a { color:var(--accent); }
+  section.sec[lang="tr"] { display:none; }
+  body.tr section.sec[lang="en"] { display:none; }
+  body.tr section.sec[lang="tr"] { display:block; }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  .issues-link { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="brand">Skip it!</span>
+    <span class="langs">
+      <button type="button" id="b-en" aria-pressed="true">English</button>
+      <button type="button" id="b-tr" aria-pressed="false">Türkçe</button>
+    </span>
+  </header>
+
+  <!-- ENGLISH -->
+  <section class="sec" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="date">Skip it! - YT Music Artist Blocker · Last updated: December 20, 2026</p>
+
+    <p class="summary"><strong>In short:</strong> Skip it! does not collect, sell or share your personal data. The developer has no servers, no analytics, no ads and no trackers. Everything the extension needs stays in your browser.</p>
+
+    <h2>What the extension stores</h2>
+    <ul>
+      <li><strong>Your blocklist, settings (on/off switches) and language choice</strong> are saved with Chrome's <code>chrome.storage.sync</code>. If Chrome sync is on, Google syncs them across your devices under Google's own privacy policy. The developer cannot see this data.</li>
+      <li><strong>Links to artist pictures</strong> for the artists you add are saved on your device with <code>chrome.storage.local</code>.</li>
+    </ul>
+
+    <h2>What the extension reads and sends</h2>
+    <ul>
+      <li><strong>The song that is playing.</strong> On music.youtube.com the extension reads the song title and artist from the page, only to decide whether to skip it. This happens on your device and is never sent anywhere.</li>
+      <li><strong>Volume.</strong> The volume slider reads and sets the volume of the YouTube Music player in your open tab. This happens on your device.</li>
+      <li><strong>Artist search suggestions.</strong> When you type in the search box, the text you typed and your chosen language are sent to music.youtube.com (YouTube Music's own search service) to get artist suggestions. The request is sent without cookies or account information. Google's privacy policy applies to that service.</li>
+      <li><strong>Artist pictures</strong> are loaded from Google/YouTube image servers. As with any image on the web, those servers can see your IP address.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>storage</strong>: to save the settings described above.</li>
+      <li><strong>Access to music.youtube.com</strong>: to read the playing song, press "next", control the volume and fetch search suggestions. The extension does not run on any other website.</li>
+    </ul>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not collect, sell, rent or share personal data.</li>
+      <li>We do not use analytics, advertising or tracking of any kind.</li>
+      <li>We do not load or run code from remote servers.</li>
+      <li>We do not use data for purposes unrelated to the extension's single purpose: skipping songs of the artists you blocked on YouTube Music.</li>
+    </ul>
+
+    <h2>Your control</h2>
+    <p>You can remove any artist with the × button or use "Clear all" in the popup. Uninstalling the extension deletes its local data. Synced settings can be managed from your Google account's Chrome sync settings.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published on this page with an updated date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Please <a class="issues-link" id="issues-en" href="#">open an issue on GitHub</a><span class="issues-fallback">open an issue in this project's GitHub repository</span>.</p>
+
+    <p style="color:var(--muted);font-size:14px">Skip it! is an independent project. It is not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube and YouTube Music are trademarks of Google LLC.</p>
+  </section>
+
+  <!-- TÜRKÇE -->
+  <section class="sec" lang="tr">
+    <h1>Gizlilik Politikası</h1>
+    <p class="date">Skip it! - YT Music Artist Blocker · Son güncelleme: 20 Aralık 2026</p>
+
+    <p class="summary"><strong>Kısaca:</strong> Skip it! kişisel verilerini toplamaz, satmaz ve paylaşmaz. Geliştiricinin sunucusu, analiz aracı, reklamı veya takip aracı yoktur. Eklentinin ihtiyaç duyduğu her şey tarayıcında kalır.</p>
+
+    <h2>Eklenti neleri saklar</h2>
+    <ul>
+      <li><strong>Kara listen, ayarların (aç/kapat anahtarları) ve dil seçimin</strong> Chrome'un <code>chrome.storage.sync</code> alanında saklanır. Chrome senkronizasyonu açıksa Google bunları cihazların arasında kendi gizlilik politikasıyla senkronize eder. Geliştirici bu veriyi göremez.</li>
+      <li>Eklediğin sanatçıların <strong>fotoğraf bağlantıları</strong> cihazında <code>chrome.storage.local</code> alanında saklanır.</li>
+    </ul>
+
+    <h2>Eklenti neleri okur ve gönderir</h2>
+    <ul>
+      <li><strong>Çalan şarkı.</strong> music.youtube.com'da eklenti, şarkıyı atlayıp atlamayacağına karar vermek için sayfadaki şarkı adını ve sanatçıyı okur. Bu işlem cihazında olur ve hiçbir yere gönderilmez.</li>
+      <li><strong>Ses.</strong> Ses çubuğu, açık sekmendeki YouTube Music oynatıcısının sesini okur ve ayarlar. Bu işlem cihazında olur.</li>
+      <li><strong>Sanatçı arama önerileri.</strong> Arama kutusuna yazdığında, yazdığın metin ve seçtiğin dil, sanatçı önerileri almak için music.youtube.com'a (YouTube Music'in kendi arama servisine) gönderilir. İstek çerez veya hesap bilgisi olmadan gönderilir. Bu servis için Google'ın gizlilik politikası geçerlidir.</li>
+      <li><strong>Sanatçı fotoğrafları</strong> Google/YouTube görsel sunucularından yüklenir. Web'deki her görselde olduğu gibi bu sunucular IP adresini görebilir.</li>
+    </ul>
+
+    <h2>İzinler</h2>
+    <ul>
+      <li><strong>storage</strong>: yukarıdaki ayarları kaydetmek için.</li>
+      <li><strong>music.youtube.com erişimi</strong>: çalan şarkıyı okumak, "sonraki"ye basmak, sesi ayarlamak ve arama önerilerini getirmek için. Eklenti başka hiçbir sitede çalışmaz.</li>
+    </ul>
+
+    <h2>Yapmadıklarımız</h2>
+    <ul>
+      <li>Kişisel veri toplamaz, satmaz, kiralamaz veya paylaşmayız.</li>
+      <li>Hiçbir analiz, reklam veya takip aracı kullanmayız.</li>
+      <li>Uzak sunuculardan kod yüklemez veya çalıştırmayız.</li>
+      <li>Veriyi eklentinin tek amacının dışında kullanmayız: YouTube Music'te engellediğin sanatçıların şarkılarını atlamak.</li>
+    </ul>
+
+    <h2>Senin kontrolün</h2>
+    <p>Popup'taki × düğmesiyle istediğin sanatçıyı çıkarabilir veya "Tümünü temizle"yi kullanabilirsin. Eklentiyi kaldırmak yerel verileri siler. Senkronize edilen ayarları Google hesabındaki Chrome senkronizasyon ayarlarından yönetebilirsin.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politika değişirse yeni sürüm, güncellenmiş tarihle bu sayfada yayınlanır.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorun veya sorularını <a class="issues-link" id="issues-tr" href="#">GitHub'da bir kayıt (issue) açarak</a><span class="issues-fallback">bu projenin GitHub deposunda bir kayıt (issue) açarak</span> iletebilirsin.</p>
+
+    <p style="color:var(--muted);font-size:14px">Skip it! bağımsız bir projedir. YouTube veya Google ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. YouTube ve YouTube Music, Google LLC'nin ticari markalarıdır.</p>
+  </section>
+
+  <footer><a id="home" href="./">Skip it!</a></footer>
+</main>
+
+<script>
+(function () {
+  var body = document.body, bEn = document.getElementById("b-en"), bTr = document.getElementById("b-tr");
+  function setLang(l) {
+    body.classList.toggle("tr", l === "tr");
+    document.documentElement.lang = l;
+    bEn.setAttribute("aria-pressed", String(l === "en"));
+    bTr.setAttribute("aria-pressed", String(l === "tr"));
+    document.title = l === "tr" ? "Gizlilik Politikası - Skip it! YT Music Artist Blocker" : "Privacy Policy - Skip it! YT Music Artist Blocker";
+    try { localStorage.setItem("lang", l); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem("lang"); } catch (e) {}
+  var start = saved || ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
+  bEn.onclick = function () { setLang("en"); };
+  bTr.onclick = function () { setLang("tr"); };
+  setLang(start);
+
+  // GitHub Pages adresinden (kullanici.github.io/depo/) Issues bağlantısını otomatik üret
+  var m = location.hostname.match(/^(.+)\.github\.io$/), repo = location.pathname.split("/")[1];
+  if (m && repo) {
+    var url = "https://github.com/" + m[1] + "/" + repo + "/issues";
+    ["issues-en", "issues-tr"].forEach(function (id) { var a = document.getElementById(id); a.href = url; a.style.display = "inline"; });
+    document.querySelectorAll(".issues-fallback").forEach(function (s) { s.style.display = "none"; });
+  }
+})();
+</script>
+</body>
+</html>

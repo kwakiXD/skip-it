@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skip it! - YT Music Artist Blocker</title>
+<meta name="description" content="A Chrome extension that automatically skips songs of the artists you block on YouTube Music.">
+<style>
+  :root { --bg:#fff; --fg:#1c1c1e; --muted:#5f6368; --accent:#e02a2a; --card:#f5f5f7; --line:#e3e3e6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --fg:#f1f1f1; --muted:#a0a0a5; --accent:#ff6b6b; --card:#1e1e1e; --line:#333; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
+  img.logo { width:72px; height:72px; border-radius:18px; }
+  h1 { font-size:38px; line-height:1.1; margin:16px 0 8px; }
+  .tag { font-size:19px; color:var(--muted); margin:0 0 28px; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  ul { padding-left:22px; } li { margin:6px 0; }
+  a { color:var(--accent); }
+  .cards { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); margin-top:24px; }
+  .cards a { display:block; padding:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--fg); font-weight:600; }
+  .cards a small { display:block; font-weight:400; color:var(--muted); margin-top:2px; }
+  .cards a:hover { border-color:var(--accent); }
+  #issues { display:none; }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="icon128.png" alt="">
+  <h1>Skip it!</h1>
+  <p class="tag">YT Music Artist Blocker · Auto-skip blocked artists on YouTube Music<br>YouTube Music'te engelli sanatçıları otomatik atla</p>
+
+  <h2>What it does · Ne yapar</h2>
+  <ul>
+    <li>Add artists to a blocklist; their songs are skipped automatically. · Sanatçıları kara listeye ekle, şarkıları otomatik atlansın.</li>
+    <li>Search with suggestions as you type. · Yazdıkça öneri ile arama.</li>
+    <li>Volume slider (1-100). · Ses çubuğu (1-100).</li>
+    <li>6 languages: English, Türkçe, Deutsch, Español, Français, Русский.</li>
+  </ul>
+
+  <div class="cards">
+    <a href="privacy.html">Privacy Policy<small>Gizlilik Politikası</small></a>
+    <a id="issues" href="#">Support / report a problem<small>Destek / sorun bildir</small></a>
+  </div>
+
+  <footer>Independent project. Not affiliated with YouTube or Google. · Bağımsız bir proje; YouTube veya Google ile bağlantısı yoktur.</footer>
+</main>
+<script>
+(function () {
+  var m = location.hostname.match(/^(.+)\.github\.io$/), repo = location.pathname.split("/")[1];
+  if (m && repo) { var a = document.getElementById("issues"); a.href = "https://github.com/" + m[1] + "/" + repo + "/issues"; a.style.display = "block"; }
+})();
+</script>
+</body>
+</html>
