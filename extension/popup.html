@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skip it! - YT Music Artist Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" class="logo">
+      <div class="brand-text">
+        <h1>Skip it!</h1>
+        <span class="sub">YT Music Artist Blocker</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="lang">
+        <button type="button" id="lang-btn" class="lang-btn" aria-haspopup="true" aria-expanded="false"
+                data-i18n-title="langTitle" data-i18n-aria="langTitle">
+          <img id="lang-flag" class="flag" alt="" src="flags/en.svg">
+          <span class="caret" aria-hidden="true">▾</span>
+        </button>
+        <div id="lang-menu" class="lang-menu" role="menu" hidden></div>
+      </div>
+
+      <label class="switch" data-i18n-title="toggleTitle" title="Turn the extension on / off">
+        <input type="checkbox" id="enabled">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </header>
+
+  <form id="add-form" autocomplete="off">
+    <input type="text" id="artist-input" placeholder="Search artist (e.g. Gojira)" data-i18n-placeholder="searchPlaceholder" maxlength="100"
+           role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list">
+    <button type="submit" data-i18n="add">Add</button>
+  </form>
+
+  <div id="suggestions" role="listbox" hidden></div>
+  <p id="msg" class="msg" role="status"></p>
+
+  <section class="vol-card">
+    <div class="vol-head">
+      <span class="vol-title" data-i18n="volumeTitle">Volume</span>
+      <span id="vol-value" class="vol-value">–</span>
+    </div>
+    <input type="range" id="vol" min="1" max="100" step="1" value="50" disabled
+           aria-label="YouTube Music volume" data-i18n-aria="volumeAria">
+    <div class="vol-scale"><span>1</span><span>100</span></div>
+    <p id="vol-note" class="vol-note" role="status"></p>
+  </section>
+
+  <label class="opt-row" id="opt-row" data-i18n-title="allowManualHint" title="">
+    <span class="opt-text" data-i18n="allowManual">Don't skip songs I pick</span>
+    <span class="switch small">
+      <input type="checkbox" id="allow-manual">
+      <span class="slider"></span>
+    </span>
+  </label>
+
+  <h2 class="section" data-i18n="blocklist">Blocklist</h2>
+  <ul id="list"></ul>
+  <p id="empty" class="empty" data-i18n="empty">Your blocklist is empty. Search for artists you want skipped and add them.</p>
+
+  <footer>
+    <span id="count"></span>
+    <button id="clear" type="button" class="link" data-i18n="clearAll">Clear all</button>
+  </footer>
+
+  <script src="ytm-api.js"></script>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
